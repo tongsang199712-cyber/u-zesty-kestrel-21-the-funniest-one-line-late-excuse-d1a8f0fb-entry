@@ -1,20 +1,22 @@
 """The Funniest One-Line Late Excuse.
 
-Revised after the competition opened. The earlier draft leaned on a
-cat asleep on the car keys; this version trades that familiar image
-for a fresher one judged against the brief's order: a single sentence
-that reads as a real excuse with a funny twist, no traffic or
-dog-ate-my-homework cliches, one tight beat, sayable out loud to a
-boss, and good-natured. Everyone has ridden an elevator that stopped
-at every floor; calling it a guided tour of your own building lands
-the twist in a single clause and every word earns its place.
+Revised again in this session. The previous line blamed an elevator
+that stopped at every floor like a guided tour; judged against the
+brief's order, that image is a familiar gripe and the tour simile
+explains the joke instead of landing an unexpected visual. This
+version keeps the same strengths -- a single sentence that reads as
+a real excuse with a funny twist, no traffic or dog-ate-my-homework
+cliches, one tight beat, sayable out loud to a boss, good-natured --
+but swaps in a fresher, concrete image: a shower dying mid-rinse and
+hair finished with a teapot. The twist lands on the final word, in a
+single clause, and every word earns its place.
 
 Gate: UTF-8 text, 1-160 characters, not only whitespace.
 """
 
 import os
 
-ENTRY = "Sorry I'm late — my elevator stopped at every floor like it was giving me a guided tour of my own building."
+ENTRY = "Sorry I'm late — my shower died mid-rinse, so I finished my hair with a teapot."
 
 
 def main() -> None:
